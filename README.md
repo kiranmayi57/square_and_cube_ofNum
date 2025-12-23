@@ -1,0 +1,1 @@
+# square_and_cube_ofNum
